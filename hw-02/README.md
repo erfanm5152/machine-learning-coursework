@@ -25,6 +25,12 @@ The initial tasks compare regressors on numeric predictions. The nearest-neighbo
 
 Interpret metrics separately for each dataset and see how performance changes as only the highest-weight features remain.
 
+### Worked example with two features
+
+![Two candidate neighbors and the distances before and after increasing the first feature weight](weighted-knn-example.png)
+
+Take the query (0, 0), candidate A at (2, 0) and candidate B at (0, 3). With equal weights A is nearer. The notebook computes the square root of the sum of squared coordinate differences multiplied by their weights. With weights (4, 1), A's distance rises to 4 and B's stays at 3. At k = 1 the prediction switches to B's class. At larger k the implementation counts class labels across the first k candidates. This constructed example isolates the effect of the distance weights. The archived chart above contains the submitted evaluation.
+
 ## Reproduce the work
 
 Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.

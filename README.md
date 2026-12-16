@@ -10,6 +10,10 @@ Three graduate assignments on data analysis, regression, classification and clus
 
 The notebooks contain the coursework source and start with cleared outputs. Supply the original inputs from your authorized local copy or the linked public sources. The examples here use invented inputs or aggregate evaluation results.
 
+## Follow a worked prediction
+
+[Homework 2](hw-02/README.md#worked-example-with-two-features) walks through a nearest-neighbor prediction that changes after reweighting two features. The [clustering notebook](hw-03/) covers unsupervised settings, where the meaning and scale of each input feature also matter.
+
 ## Dataset links
 
-- [Exercise 03 data and access notes](hw-03/#data-access)
+- [Exercise 03 data and access notes](hw-03/README.md#data-access)
