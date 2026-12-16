@@ -21,6 +21,8 @@ flowchart LR
 
 The classification exercises use labels for training or evaluation. In the clustering sections, points are assigned to centroids or connected through density neighborhoods. For pixel quantization, the points are colors and the assigned centroid becomes the pixel's output color. The HTML files show the original sequences.
 
+![Illustration comparing centroid and density clustering with pixel quantization](clustering-methods.png)
+
 ## Results and examples
 
 ## Reproduce the work
