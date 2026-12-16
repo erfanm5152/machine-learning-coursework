@@ -17,6 +17,10 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+### Experimental design
+
+Start with the original CSV so that every transformation can be traced from its input fields. Inspect missing values and shape after each cleaning step, then follow the derived features into the plot cells. A frequency plot represents records that remain after its own filter, which can differ across views.
+
 ## Results and examples
 
 Check which records enter each chart and which transformations change the denominators.

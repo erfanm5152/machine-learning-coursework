@@ -17,6 +17,10 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+### Experimental design
+
+The classification exercises use labels for training or evaluation. In the clustering sections, points are assigned to centroids or connected through density neighborhoods. For pixel quantization, the points are colors and the assigned centroid becomes the pixel's output color. The HTML files show the original sequences.
+
 ## Results and examples
 
 ## Reproduce the work
@@ -24,6 +28,10 @@ flowchart LR
 Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.
 
 The notebook copy includes the source cells and starts with cleared outputs.
+
+## Data access
+
+The course package contains Pima Indians Diabetes and the Compound, D31, Pathbased and Spiral clustering examples. See the [UCI Pima Indians Diabetes record](https://archive.ics.uci.edu/dataset/34/pima%2Bindians%2Bdiabetes) and the [SIPU clustering datasets](https://cs.joensuu.fi/sipu/datasets/) for their origins. Use the supplied course filenames and splits to match the submitted experiments.
 
 ## Submitted artifacts
 

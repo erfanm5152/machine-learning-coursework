@@ -17,6 +17,10 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+### Experimental design
+
+The initial tasks compare regressors on numeric predictions. The nearest-neighbor section uses a weighted distance so some feature differences matter more than others. Compare the full feature set against the top-weight feature subset at matched k and split settings. The notebook uses separate course tables for house prices, song sales and the third task.
+
 ## Results and examples
 
 Interpret metrics separately for each dataset and see how performance changes as only the highest-weight features remain.

@@ -9,3 +9,7 @@ Three graduate assignments on data analysis, regression, classification and clus
 | [Classification, clustering, and image quantization](hw-03/) | Compare supervised and unsupervised baselines on tables and synthetic cluster shapes, then apply clustering to image compression. |
 
 The notebooks contain the coursework source and start with cleared outputs. Supply the original inputs from your authorized local copy or the linked public sources. The examples here use invented inputs or aggregate evaluation results.
+
+## Dataset links
+
+- [Exercise 03 data and access notes](hw-03/#data-access)
