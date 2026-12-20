@@ -19,11 +19,9 @@ flowchart LR
 
 ### Experimental design
 
-The classification exercises use labels for training or evaluation. In the clustering sections, points are assigned to centroids or connected through density neighborhoods. For pixel quantization, the points are colors and the assigned centroid becomes the pixel's output color. The HTML files show the original sequences.
+The classification exercises use labels for training or evaluation. In the clustering sections, points are assigned to centroids or connected through density neighborhoods. For pixel quantization, the points are colors and the assigned centroid becomes the pixel's output color.
 
 ![Illustration comparing centroid and density clustering with pixel quantization](clustering-methods.png)
-
-## Results and examples
 
 ## Reproduce the work
 
@@ -38,3 +36,7 @@ The course package contains Pima Indians Diabetes and the Compound, D31, Pathbas
 ## Submitted artifacts
 
 - [notebook.ipynb](notebook.ipynb)
+
+### Synthetic image quantization
+
+The notebook opens the [generated RGB pattern](synthetic-palette.png) from the notebook directory or repository root. Its 72 × 48 pixels form three color bands with different patches and gradients. Run the image experiment cells to compare an image reconstructed from cluster centroids at different palette sizes.

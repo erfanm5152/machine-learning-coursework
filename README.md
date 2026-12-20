@@ -17,3 +17,5 @@ The notebooks contain the coursework source and start with cleared outputs. Supp
 ## Dataset links
 
 - [Exercise 03 data and access notes](hw-03/README.md#data-access)
+
+[Synthetic image quantization](hw-03/README.md#synthetic-image-quantization).
